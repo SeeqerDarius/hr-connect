@@ -13,8 +13,8 @@ export default function Header() {
   const navItems = [
     { label: 'Home', href: '/' },
     //{ label: 'Speakers', href: '/speakers' },
-    //{ label: 'Agenda', href: '/agenda' },
-    //{ label: 'About Us', href: '/about' },
+    { label: 'Agenda', href: '/agenda' },
+    { label: 'About Us', href: '/about' },
     //{label: 'Committee', href: '/planning-committee' },
     //{ label: 'Venue', href: '/venue' },
     { label: 'Gallery', href: '/gallery' },
